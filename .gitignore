@@ -1,1 +1,5 @@
 Twiter_Dataset.csv
+
+# Local environment files
+.env*
+!.env.example
